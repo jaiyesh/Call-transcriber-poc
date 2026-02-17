@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Call Transcriber</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <h1>Live Call Transcriber</h1>
+    <p class="hint">Chrome/Edge only. Use headphones to avoid echo. When sharing a tab, check "Share audio".</p>
+  </header>
+
+  <div class="controls">
+    <button id="btn-start">Start Transcription</button>
+    <button id="btn-stop" disabled>Stop Transcription</button>
+    <span id="status" class="status">Idle</span>
+  </div>
+
+  <div class="columns">
+    <div class="column">
+      <h2>You (Mic)</h2>
+      <div id="mic-transcript" class="transcript-box"></div>
+    </div>
+    <div class="column">
+      <h2>Other Person (Speaker)</h2>
+      <div id="speaker-transcript" class="transcript-box"></div>
+    </div>
+  </div>
+
+  <script src="/static/mic-transcriber.js"></script>
+  <script src="/static/speaker-capture.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>
